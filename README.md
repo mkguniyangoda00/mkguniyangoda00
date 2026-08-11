@@ -43,7 +43,7 @@
   <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" />
 </p>
 
-> **ASP.NET Core** | RESTful APIs | MVC | Blazor Server & WebAssembly
+> **ASP.NET Core** | RESTful APIs | MVC | Blazor
 
 ### 🗄️ Databases
 <p>
